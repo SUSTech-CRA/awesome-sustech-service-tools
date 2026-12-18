@@ -44,3 +44,4 @@
 3. TIS-教务系统中考试成绩导出为Excel表格 by @lethal233 [📁仓库](https://github.com/lethal233/sustech-tis-converter)
 4. IPTV电视直播 by @liziwl：[📁仓库](https://github.com/liziwl/iptv-panel-react)
 5. 南科大本科生毕业论文 Typst 模版 by @dazhi0619 [📁仓库](https://github.com/dazhi0619/sustech-ug-thesis-typst)
+6. 南科大 VPN 第三方客户端 EZ4Connect 南科大版（Windows / macOS / Linux，免装官方控件） by @Young-wm [📁仓库](https://github.com/Young-wm/EZ4Connect-SUSTech)
